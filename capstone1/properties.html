@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DreamSpace Realty | Properties</title>
-
 <style>
 * {
   margin: 0;
@@ -50,13 +49,11 @@ nav a:hover {
 }
 
 .section {
-  max-width: 1100px;
-  margin: 36px auto;
-  padding: 0 18px;
+  padding: 36px;
+  text-align: center;
 }
 
-.section h2 {
-  text-align: center;
+h2 {
   margin-bottom: 24px;
   color: #0a4c8a;
 }
@@ -64,39 +61,43 @@ nav a:hover {
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 20px;
+  gap: 18px;
+  margin-top: 20px;
+  padding: 0 18px;
 }
 
-.card {
+.property {
   background: white;
   border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
-  transition: transform 0.2s;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.card:hover {
-  transform: translateY(-5px);
+.property:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.15);
 }
 
-.card img {
+.property img {
   width: 100%;
   height: 180px;
   object-fit: cover;
 }
 
-.card .details {
+.property .meta {
   padding: 14px;
+  text-align: left;
 }
 
-.card .details h3 {
-  margin-bottom: 6px;
+.property h3 {
   font-size: 18px;
   color: #0a4c8a;
+  margin-bottom: 6px;
 }
 
-.card .details p {
-  font-size: 14px;
+.property p {
+  font-size: 15px;
   color: #555;
 }
 </style>
@@ -112,73 +113,151 @@ nav a:hover {
 </nav>
 
 <div class="section">
-  <h2>All Listings</h2>
+  <h2>Our Properties</h2>
   <div class="grid">
-    <div class="card">
-      <img src="https://images.pexels.com/photos/1732414/pexels-photo-1732414.jpeg" alt="Luxury Sea View Villa">
-      <div class="details">
-        <h3>Luxury Sea View Villa • South Mumbai</h3>
-        <p>₹4.2 Cr | 4 BHK | 5500 sq. ft.</p>
-      </div>
-    </div>
-
-    <div class="card">
-      <img src="https://images.pexels.com/photos/2587054/pexels-photo-2587054.jpeg" alt="Signature Apartment">
-      <div class="details">
-        <h3>Signature Apartment • Gurgaon</h3>
-        <p>₹1.85 Cr | 3 BHK | High-rise with amenities</p>
-      </div>
-    </div>
-
-    <div class="card">
-      <img src="https://assets.architecturaldigest.in/photos/62f4d46616c88215b7e80d3b/16:9/w_2240,c_limit/Step%20into%205%20of%20the%20most%20beautiful%20villas%20in%20Bengaluru.jpg" alt="Exclusive Penthouse">
-      <div class="details">
-        <h3>Exclusive Penthouse • Whitefield, Bangalore</h3>
-        <p>₹3.1 Cr | 4 BHK Duplex | 3200 sq. ft.</p>
-      </div>
-    </div>
-
-    <div class="card">
-      <img src="https://images.pexels.com/photos/3935320/pexels-photo-3935320.jpeg" alt="2 BHK Starter Home">
-      <div class="details">
-        <h3>2 BHK Starter • Kolkata</h3>
-        <p>₹78 L | 950 sq. ft.</p>
-      </div>
-    </div>
-
-    <div class="card">
-      <img src="https://images.pexels.com/photos/1571471/pexels-photo-1571471.jpeg" alt="Compact Studio Chennai">
-      <div class="details">
-        <h3>Compact Studio • Chennai</h3>
-        <p>₹38 L | 500 sq. ft.</p>
-      </div>
-    </div>
-
-    <div class="card">
-      <img src="https://images.pexels.com/photos/462235/pexels-photo-462235.jpeg" alt="Garden Home Hyderabad">
-      <div class="details">
-        <h3>Garden Home • Hyderabad</h3>
-        <p>₹1.4 Cr | 3 BHK Townhouse</p>
-      </div>
-    </div>
-
-    <div class="card">
+    <div class="property">
       <img src="https://images.pexels.com/photos/210617/pexels-photo-210617.jpeg" alt="Luxury Villa Mumbai">
-      <div class="details">
-        <h3>Modern Villa • Pune</h3>
-        <p>₹3.2 Cr | 4 BHK | Private Pool</p>
+      <div class="meta">
+        <h3>Luxury Villa • Mumbai</h3>
+        <p>₹3.5 Cr • 4 BHK • Sea View • Spacious modern interiors and private garden.</p>
       </div>
     </div>
 
-    <div class="card">
-      <img src="https://static.dezeen.com/uploads/2021/06/ksaraah-house-taliesyn_dezeen_2364_hero_0.jpg" alt="Apartment Delhi">
-      <div class="details">
+    <div class="property">
+      <img src="https://thearchitectsdiary.com/wp-content/uploads/2024/09/bangalore-house-1-1024x921.png" alt="Apartment Delhi">
+      <div class="meta">
         <h3>Elite Apartment • New Delhi</h3>
-        <p>₹2.0 Cr | 3 BHK | Prime Location</p>
+        <p>₹2.1 Cr • 3 BHK • Diplomatic Enclave • High-floor apartment with city skyline views.</p>
+      </div>
+    </div>
+
+    <div class="property">
+      <img src="https://images.pexels.com/photos/280222/pexels-photo-280222.jpeg" alt="Studio Bengaluru">
+      <div class="meta">
+        <h3>Modern Studio • Bengaluru</h3>
+        <p>₹45 L • 1 RK • Near Tech Park • Compact yet luxurious living space for professionals.</p>
+      </div>
+    </div>
+
+    <div class="property">
+      <img src="https://www.houseofhiranandani.com/vlogs/storage/2019/07/Residential-Investments.jpg" alt="Gurgaon Apartment">
+      <div class="meta">
+        <h3>Signature Apartment • Gurgaon</h3>
+        <p>₹1.85 Cr • 3 BHK • High-rise with panoramic city view and modern amenities.</p>
+      </div>
+    </div>
+
+    <div class="property">
+      <img src="https://jadehospitainment.com/wp-content/uploads/2024/09/pool-1.webp" alt="Bangalore Penthouse">
+      <div class="meta">
+        <h3>Exclusive Penthouse • Bangalore</h3>
+        <p>₹3.1 Cr • 4 BHK Duplex • Two-level luxury living with private terrace.</p>
+      </div>
+    </div>
+
+    <div class="property">
+      <img src="https://images.pexels.com/photos/3935320/pexels-photo-3935320.jpeg" alt="Kolkata Apartment">
+      <div class="meta">
+        <h3>2 BHK Starter • Kolkata</h3>
+        <p>₹78 L • 950 sq. ft. • Affordable modern apartment with all amenities.</p>
+      </div>
+    </div>
+
+    <div class="property">
+      <img src="https://images.pexels.com/photos/1571471/pexels-photo-1571471.jpeg" alt="Chennai Studio">
+      <div class="meta">
+        <h3>Compact Studio • Chennai</h3>
+        <p>₹38 L • 500 sq. ft. • Perfect for single professionals, modern design.</p>
+      </div>
+    </div>
+
+    <div class="property">
+      <img src="https://images.pexels.com/photos/462235/pexels-photo-462235.jpeg" alt="Hyderabad Villa">
+      <div class="meta">
+        <h3>Garden Home • Hyderabad</h3>
+        <p>₹1.4 Cr • 3 BHK Townhouse • Private garden, well-connected location.</p>
+      </div>
+    </div>
+
+    <div class="property">
+      <img src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg" alt="Luxury Villa Pune">
+      <div class="meta">
+        <h3>Luxury Villa • Pune</h3>
+        <p>₹2.8 Cr • 4 BHK • Modern interiors with pool and landscaped garden.</p>
+      </div>
+    </div>
+
+    <div class="property">
+      <img src="https://images.pexels.com/photos/4393919/pexels-photo-4393919.jpeg" alt="Apartment Jaipur">
+      <div class="meta">
+        <h3>High-End Apartment • Jaipur</h3>
+        <p>₹1.5 Cr • 3 BHK • Fully furnished with terrace access and amenities.</p>
       </div>
     </div>
   </div>
 </div>
 
 </body>
+<script>
+const propertyCards = document.querySelectorAll(".property");
+propertyCards.forEach(card => {
+  card.addEventListener("click", () => {
+    const title = card.querySelector("h3").textContent;
+    const desc = card.querySelector("p").textContent;
+    alert(`Property: ${title}\nDetails: ${desc}`);
+  });
+});
+
+propertyCards.forEach(card => {
+  card.addEventListener("mouseover", () => {
+    card.style.boxShadow = "0 12px 24px rgba(0,0,0,0.25)";
+  });
+  card.addEventListener("mouseout", () => {
+    card.style.boxShadow = "0 4px 16px rgba(0,0,0,0.08)";
+  });
+});
+
+const filterBtn = document.createElement("button");
+filterBtn.textContent = "Filter Properties";
+filterBtn.style.margin = "20px";
+filterBtn.style.padding = "10px 14px";
+filterBtn.style.border = "none";
+filterBtn.style.borderRadius = "6px";
+filterBtn.style.background = "#0a4c8a";
+filterBtn.style.color = "white";
+filterBtn.style.cursor = "pointer";
+document.body.insertBefore(filterBtn, document.querySelector(".section"));
+
+filterBtn.addEventListener("click", () => {
+  const query = prompt("Enter keyword to filter properties:");
+  if(query === null) return;
+  propertyCards.forEach(card => {
+    const title = card.querySelector("h3").textContent.toLowerCase();
+    card.style.display = title.includes(query.toLowerCase()) ? "block" : "none";
+  });
+});
+
+const grid = document.querySelector(".grid");
+const cards = document.querySelectorAll(".property");
+cards.forEach(card => {
+  card.style.opacity = 0;
+  card.style.transform = "translateY(40px)";
+  card.style.transition = "all 0.6s ease-out";
+});
+
+window.addEventListener("scroll", () => {
+  const scrollY = window.scrollY + window.innerHeight;
+  cards.forEach(card => {
+    if(scrollY > card.offsetTop + 60){
+      card.style.opacity = 1;
+      card.style.transform = "translateY(0)";
+    }
+  });
+});
+</script>
+
+
+
+
+
 </html>

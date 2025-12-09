@@ -253,4 +253,55 @@ footer {
 </footer>
 
 </body>
+<script>
+const propertyCards = document.querySelectorAll(".property-card");
+propertyCards.forEach(card => {
+  card.addEventListener("click", () => {
+    const title = card.querySelector("h4").textContent;
+    const price = card.querySelector("p").textContent;
+    alert(`Property: ${title}\nDetails: ${price}`);
+  });
+});
+
+const searchBtn = document.querySelector(".search-bar button");
+const searchInput = document.querySelector(".search-bar input");
+const searchSelect = document.querySelector(".search-bar select");
+
+searchBtn.addEventListener("click", () => {
+  const query = searchInput.value.trim() || "Any location";
+  const type = searchSelect.value;
+  alert(`Searching for: ${query}\nType: ${type}`);
+});
+
+const infoCards = document.querySelectorAll(".cards .card");
+infoCards.forEach((card, index) => {
+  card.addEventListener("click", () => {
+    const messages = [
+      "We have 20+ years of trusted service!",
+      "Luxury homes at affordable prices.",
+      "Our experts guide you every step of the way."
+    ];
+    alert(messages[index]);
+  });
+});
+
+const sections = document.querySelectorAll(".section");
+window.addEventListener("scroll", () => {
+  const scrollY = window.scrollY + window.innerHeight;
+  sections.forEach(section => {
+    if(scrollY > section.offsetTop + 100){
+      section.style.opacity = 1;
+      section.style.transform = "translateY(0)";
+    }
+  });
+});
+
+sections.forEach(section => {
+  section.style.opacity = 0;
+  section.style.transform = "translateY(40px)";
+  section.style.transition = "all 0.6s ease-out";
+});
+</script>
+
+
 </html>

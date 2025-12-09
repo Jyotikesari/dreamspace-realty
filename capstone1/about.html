@@ -161,4 +161,31 @@ nav a:hover {
 </div>
 
 </body>
+<script>
+const modeBtn = document.getElementById("modeBtn");
+modeBtn.onclick = function () {
+  if (document.body.style.background === "white") {
+    document.body.style.background = "#222";
+    document.body.style.color = "white";
+  } else {
+    document.body.style.background = "white";
+    document.body.style.color = "black";
+  }
+};
+
+document.getElementById("aboutBtn").onclick = function () {
+  alert("Thank you for reading about us!");
+};
+
+document.getElementById("aboutText").onmouseover = function () {
+  this.style.background = "#dcecff";
+};
+document.getElementById("aboutText").onmouseout = function () {
+  this.style.background = "transparent";
+};
+</script>
+
+
+
+
 </html>

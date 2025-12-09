@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DreamSpace Realty | Login</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #222;
+}
+
+.container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #0a4c8a;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+input[type="email"],
+input[type="password"] {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button {
+  padding: 12px;
+  background: #0a4c8a;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #187bcd;
+}
+
+p {
+  text-align: center;
+  margin-top: 10px;
+}
+
+p a {
+  color: #0a4c8a;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+p a:hover {
+  color: #187bcd;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Login</h2>
+  <form action="#" method="post">
+    <input type="email" placeholder="Email" required>
+    <input type="password" placeholder="Password" required>
+    <button type="submit">Login</button>
+  </form>
+  <p>Don't have an account? <a href="signup.html">Signup</a></p>
+</div>
+
+</body>
+<script>
+document.querySelectorAll("input").forEach(i=>{
+  i.onfocus=()=>i.style.borderColor="#0a4c8a"
+  i.onblur=()=>i.style.borderColor="#ccc"
+})
+
+document.querySelector("form").onsubmit=e=>{
+  e.preventDefault()
+  alert("Login successful!")
+}
+
+document.querySelector("button").onclick=()=>{alert("Logging in...")}
+</script>
+
+
+
+</html>
